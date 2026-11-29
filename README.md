@@ -136,8 +136,6 @@ flowchart LR
 
 <img src="https://streak-stats.demolab.com?user=i-Rony-op&hide_border=true&background=0d1117&ring=e8b04b&fire=e8b04b&currStreakLabel=e8b04b&sideLabels=c9d1d9&dates=8b949e&currStreakNum=f8f6f1&sideNums=f8f6f1" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=i-Rony-op&bg_color=0d1117&color=c9d1d9&line=e8b04b&point=f8f6f1&area=true&area_color=e8b04b&hide_border=true&custom_title=commits%20over%20time" />
-
 </div>
 
 ### `~/raunak $ ./snake --eat contributions`
